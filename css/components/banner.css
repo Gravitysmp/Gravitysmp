@@ -1,0 +1,76 @@
+#hero-banner {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    background: radial-gradient(rgba(255, 255, 255, 0.4), rgba(86, 26, 165, 0.4)),
+        url("../../https://static.planetminecraft.com/files/resource_media/screenshot/12960844_lrg.png");
+    background-size: cover;
+    background-position: center;
+}
+
+#hero-banner .textArea {
+    text-align: center;
+    padding-top: 160px;
+    padding-bottom: 40px;
+}
+
+#hero-banner .textArea h1 {
+    color: #8000ff;
+    font-size: 50px;
+    font-weight: bold;
+    text-shadow: 2px 2px 2px black;
+}
+
+#hero-banner .textArea h1 .highlight {
+    color: #00ddff;
+    font-size: 50px;
+    font-weight: bold;
+    text-shadow: 2px 2px 2px rgb(132, 0, 248);
+}
+
+#hero-banner .textArea p {
+    color: #ffffff;
+    font-size: 20px;
+    width: 50%;
+    margin: auto;
+    text-shadow: 2px 2px 2px rgb(0, 0, 0);
+}
+
+#hero-banner .textArea .btn {
+    display: inline-block;
+    padding: 10px;
+    margin-top: 20px;
+    font-size: 20px;
+    color: #fff;
+    background-color: #000000;
+    border-radius: 4px;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.2);
+}
+
+#hero-banner .textArea .btn:hover {
+    background-color: #06070d;
+}
+
+@media screen and (max-width: 1120px) {
+    #hero-banner .textArea {
+        padding-top: 120px;
+    }
+
+    #hero-banner .textArea h1 {
+        font-size: 44px;
+    }
+
+    #hero-banner .textArea p {
+        font-size: 16px;
+        width: 60%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    #hero-banner .textArea {
+        padding-top: 100px;
+      }
+    #hero-banner .textArea p {
+        width: 80%;
+    }
+}

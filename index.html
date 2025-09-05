@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Gravity Store - New UI</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="./img/logo2.png">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- TAILWIND CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- CUSTOM FONT: MINECRAFT EVENINGS -->
+    <style>
+        @font-face {
+            font-family: 'MinecraftEvenings';
+            src: url('./fonts/MinecraftEvenings.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+        }
+        body {
+            font-family: 'MinecraftEvenings', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-950 text-gray-200 scroll-smooth" id="top">
+
+<!-- HEADER -->
+<header class="bg-gray-900 sticky top-0 z-50 shadow-md">
+    <div class="container mx-auto flex justify-between items-center p-4">
+        <div class="flex items-center gap-3">
+            <img src="./img/Minecraft-PNG-Free-Download.png" class="h-10 animate-bounce">
+        <h1 class="text-2xl font-bold animate-pulse mb-6">
+            <span class="text-blue-400 animate-bounce">Gravity</span>
+            <span class="text-red-400 animate-pulse">Store</span>
+        </h1>
+        </div>
+        <nav>
+            <ul class="hidden md:flex gap-6 text-sm">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="/categoryGame.html" class="nav-link">Acc for Sell</a></li>
+                    <li><a href="profile.html" class="nav-link">Information Server</a></li>
+                    <li><a href="gameDetails.html" class="nav-link active">Game Details</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO IMAGE -->
+<section class="relative w-full h-[400px] md:h-[500px] overflow-hidden">
+    <img src="https://static.planetminecraft.com/files/resource_media/screenshot/12960844_lrg.png" 
+         alt="Minecraft Hero" 
+         class="object-cover w-full h-full brightness-75">
+    <div class="absolute inset-0 flex flex-col justify-center items-center text-center text-white">
+        <h2 class="text-4xl md:text-6xl font-bold drop-shadow-lg">Welcome to Gravity Store</h2>
+        <p class="mt-4 text-lg md:text-xl text-gray-200">Get your favorite Minecraft Ranks & Items</p>
+        <a href="#ranks" 
+           class="mt-6 bg-yellow-400 text-gray-900 px-6 py-3 rounded-lg font-bold hover:bg-yellow-500 transition hover:scale-105">
+           Shop Now
+        </a>
+    </div>
+</section>
+
+<!-- RANKS SECTION -->
+<section id="ranks" class="container mx-auto p-6">
+    <h2 class="text-3xl font-bold text-center text-yellow-400 mb-6">Available Ranks</h2>
+    <div class="grid gap-6 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-4">
+
+        <!-- Rank $3 -->
+        <article class="bg-gray-800 p-6 rounded-xl shadow hover:scale-105 transition transform">
+            <img src="./img/2123b603ed533af1d0985290cc4d220146668464.png" alt="" class="rounded-lg mb-4 w-full">
+            <h3 class="text-xl font-bold mb-2">VIP 3$</h3>
+            <p class="text-gray-300 text-sm mb-4">Basic VIP rank with standard features.</p>
+            <a href="buy.html?rank=VIP" class="buy-btn block text-center bg-yellow-400 text-gray-900 px-4 py-2 rounded hover:bg-yellow-500 hover:scale-105 transition transform">Buy Now</a>
+        </article>
+
+        <!-- Rank $5 -->
+        <article class="bg-gray-800 p-6 rounded-xl shadow hover:scale-105 transition transform">
+            <img src="./img/91960ed90737dc2f6542c4ed65b0a01fdab721bc.png" alt="" class="rounded-lg mb-4 w-full">
+            <h3 class="text-xl font-bold mb-2">MVP 5$</h3>
+            <p class="text-gray-300 text-sm mb-4">Extra perks like exclusive skins and special server access.</p>
+            <a href="buy.html?rank=MVP" class="buy-btn block text-center bg-yellow-400 text-gray-900 px-4 py-2 rounded hover:bg-yellow-500 hover:scale-105 transition transform">Buy Now</a>
+        </article>
+
+        <!-- Rank $10 -->
+        <article class="bg-gray-800 p-6 rounded-xl shadow hover:scale-105 transition transform">
+            <img src="./img/01ddc0c2fac9738bbf82adc11ff1c526fc546331.png" alt="" class="rounded-lg mb-4 w-full">
+            <h3 class="text-xl font-bold mb-2">MVP+ 10$</h3>
+            <p class="text-gray-300 text-sm mb-4">Premium features including special mounts and privileges.</p>
+            <a href="buy.html?rank=MVP+" class="buy-btn block text-center bg-yellow-400 text-gray-900 px-4 py-2 rounded hover:bg-yellow-500 hover:scale-105 transition transform">Buy Now</a>
+        </article>
+
+        <!-- Rank $15 -->
+        <article class="bg-gray-800 p-6 rounded-xl shadow hover:scale-105 transition transform">
+            <img src="./img/OIP (3).webp" alt="" class="rounded-lg mb-4 w-full">
+            <h3 class="text-xl font-bold mb-2">MVP++ 15$</h3>
+            <p class="text-gray-300 text-sm mb-4">Ultimate rank with all perks, exclusive items, and priority access.</p>
+            <a href="buy.html?rank=MVP++" class="buy-btn block text-center bg-yellow-400 text-gray-900 px-4 py-2 rounded hover:bg-yellow-500 hover:scale-105 transition transform">Buy Now</a>
+        </article>
+    </div>
+</section>
+
+<!-- Audio for Buy Now click -->
+<audio id="buy-sound" src="https://pixabay.com/sound-effects/minecraft-villager-289282/"></audio>
+
+<!-- FOOTER -->
+<footer class="bg-gray-900 py-6 mt-10 text-center text-gray-400 text-sm">
+    <p>ⓒ Designed with ❤️ by <span class="text-yellow-400">premuim</span> | Distributed by <span class="text-yellow-400">premuim</span></p>
+</footer>
+
+<!-- SCRIPT FOR SOUND + ANIMATION -->
+<script>
+    const buyButtons = document.querySelectorAll('.buy-btn');
+    const buySound = document.getElementById('buy-sound');
+
+    buyButtons.forEach(button => {
+        button.addEventListener('click', (e) => {
+            buySound.volume = 0.5;
+            buySound.currentTime = 0;
+            buySound.play();
+
+            button.classList.add('animate-bounce');
+            setTimeout(() => {
+                button.classList.remove('animate-bounce');
+            }, 500);
+        });
+    });
+</script>
+
+</body>
+</html>
